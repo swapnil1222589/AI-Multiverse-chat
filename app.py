@@ -57,7 +57,7 @@ for message in st.session_state.messages:
         message["role"],
         avatar=bot_avatar if message["role"] == "assistant" else None
     ):
-        st.write(message["content"]) 
+        st.write(message["content"])  
 
 user_input = st.chat_input("Type your message...")
 
