@@ -38,7 +38,7 @@ intensity = st.sidebar.slider(
     value=5
 )
 
-avatars = {
+avatars = { 
     "Friendly Teacher": "👩‍🏫",
     "Expert Hacker": "💻",
     "Stand-up Comedian": "😂",
