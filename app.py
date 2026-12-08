@@ -68,7 +68,7 @@ if user_input:
         "content": user_input
     })
 
-    with st.chat_message("user"):
+    with st.chat_message("user"): 
         st.write(user_input)
 
     instructions = f"""
