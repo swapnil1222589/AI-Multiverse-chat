@@ -21,7 +21,7 @@ st.sidebar.title("⚙️ App Settings")
 
 personality = st.sidebar.selectbox(
     "Choose AI Personality",
-    [
+    [ 
         "Friendly Teacher",
         "Expert Hacker",
         "Stand-up Comedian",
