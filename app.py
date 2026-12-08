@@ -4,7 +4,7 @@ from google import genai
 st.set_page_config(
     page_title="AI Multiverse Chat",
     page_icon="🤖",              
-    layout="centered"
+    layout="centered" 
 )
 
 client = genai.Client(
